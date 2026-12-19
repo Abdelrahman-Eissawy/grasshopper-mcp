@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Grasshopper MCP server (stdio). Drives the Grasshopper canvas inside Rhino 8
+Grasshopper MCP server (stdio). Drives the Grasshopper canvas inside Rhino 8 or newer
 through the same bridge as the Rhino MCP.
 Run:  python grasshopper_mcp_server.py
 """
@@ -50,7 +50,7 @@ VALUE = {
     "required": ["target", "value"], "additionalProperties": False,
 }
 
-INSTRUCTIONS = """Drives Grasshopper inside a live Rhino 8 session (AEC MCP bridge).
+INSTRUCTIONS = """Drives Grasshopper inside a live Rhino session (Rhino 8 or newer) (AEC MCP bridge).
 Workflow tips:
 - gh_status first. gh_document opens/creates/saves definitions.
 - Build with gh_build: place components (with keys), set slider/panel values and wire them in ONE call. It solves and reports runtime errors/warnings.
